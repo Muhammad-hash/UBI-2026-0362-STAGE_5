@@ -8,6 +8,7 @@
   "repository": "https://github.com/Muhammad-hash/UBI-2026-0362-STAGE_5",
   "language": "Python 3.13",
   "entrypoint": "main.py",
+  "github": "https://github.com/Muhammad-hash/UBI-2026-0362-STAGE_5.git",
   "tests": {
     "framework": "pytest",
     "passed": 36,
