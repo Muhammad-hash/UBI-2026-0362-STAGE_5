@@ -1,0 +1,30 @@
+[
+    {
+        "observed_at": "2026-07-25T17:24:15.934272+00:00",
+        "host": "127.0.0.1",
+        "port": 22557,
+        "protocol": "tcp",
+        "service": "unknown",
+        "source_tool": "internal",
+        "source_file": "runtime",
+        "confidence": "high",
+        "notes": "port discovery",
+        "banner": "RLY/2 READY profile=dynamic",
+        "technology": "Unknown",
+        "fingerprint_confidence": "low"
+    },
+    {
+        "observed_at": "2026-07-25T17:24:15.983525+00:00",
+        "host": "127.0.0.1",
+        "port": 19271,
+        "protocol": "tcp",
+        "service": "unknown",
+        "source_tool": "internal",
+        "source_file": "runtime",
+        "confidence": "high",
+        "notes": "port discovery",
+        "banner": "",
+        "technology": "Unknown",
+        "fingerprint_confidence": "low"
+    }
+]

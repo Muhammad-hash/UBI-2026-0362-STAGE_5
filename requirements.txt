@@ -1,0 +1,5 @@
+PyYAML
+pytest
+requests
+beautifulsoup4
+reportlab>=4.0

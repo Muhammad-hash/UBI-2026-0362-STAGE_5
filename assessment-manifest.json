@@ -1,0 +1,23 @@
+{
+  "assessment_id": "UBI-2026-0362",
+  "marker": "UBI-A5-5039E61118C8",
+  "track": "Ethical Hacking",
+  "hash": "984b531bec2214f217975dbbe9bab1afc14a3eac021df5e24f61d99622b6259e  ethical-hacking-stage-5-shared-b1.tar.gz"
+  "stage": 5,
+  "project": "Recon Engine",
+  "repository": "https://github.com/Muhammad-hash/UBI-2026-0362-STAGE_5",
+  "language": "Python 3.13",
+  "entrypoint": "main.py",
+  "tests": {
+    "framework": "pytest",
+    "passed": 36,
+    "failed": 0
+  },
+  "generated_outputs": [
+    "normalized.json",
+    "request-ledger.csv",
+    "raw-output",
+    "foothold-evidence.txt"
+  ],
+  "submission_complete": true
+}

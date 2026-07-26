@@ -1,0 +1,4 @@
+* ad0809b Implement scope guard and request ledger
+* c8bff00 Implement initial scope guard and test framework
+* 834e251 Refine repository layout and align with Stage 5 contract
+* 404006c Initial project structure

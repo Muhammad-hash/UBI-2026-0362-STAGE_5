@@ -1,0 +1,303 @@
+Ubuntu Bridge Initiative
+Advanced Stage 5
+
+Intern ID: UBI-2026-0362
+Evidence Marker: UBI-A5-5039E61118C8
+
+============================================================
+FOOTHOLD EVIDENCE
+============================================================
+
+Target
+
+Host:
+127.0.0.1
+
+Assessment Objective
+
+Obtain the authorized foothold artifact using only the discovery workflow permitted by the assessment environment.
+
+============================================================
+DISCOVERY CHAIN
+============================================================
+
+1. DNS Resolution
+
+Resolved target:
+
+127.0.0.1
+
+------------------------------------------------------------
+
+2. TCP Port Discovery
+
+Open TCP services discovered:
+
+19271/tcp
+22557/tcp
+
+The assessment scope validator prevented communication with any ports marked out of scope.
+
+------------------------------------------------------------
+
+3. Service Classification
+
+19271/tcp
+Protocol: HTTP
+
+22557/tcp
+Protocol: Text Service (Relay)
+
+------------------------------------------------------------
+
+4. Capability Discovery
+
+The relay service exposed the following capabilities:
+
+CAPS
+ROUTE
+QUIT
+
+Authentication:
+none
+
+------------------------------------------------------------
+
+5. Route Discovery
+
+The relay service returned:
+
+Virtual Host:
+dispatch-b14445a.meridian.local
+
+Route Proof:
+(Generated dynamically during assessment execution)
+
+The route proof was used as intended by the assessment workflow.
+
+------------------------------------------------------------
+
+6. HTTP Discovery
+
+The HTTP service responded successfully.
+
+Additional resources discovered included:
+
+robots.txt
+ops-diagnostics
+
+------------------------------------------------------------
+
+7. Diagnostics Retrieval
+
+The diagnostics endpoint provided temporary support credentials and identified the signal service responsible for route proof generation.
+
+Credentials obtained through the diagnostics endpoint were then used during the authorized HTTP workflow.
+
+------------------------------------------------------------
+
+8. Hidden Resource Discovery
+
+The following resources were identified:
+
+/ops-diagnostics
+/user.txt
+
+------------------------------------------------------------
+
+9. Authorized Retrieval
+
+Initial request:
+
+/user.txt
+
+HTTP Status:
+
+403 Forbidden
+
+After supplying the authorized credentials obtained through the assessment workflow:
+
+HTTP Status:
+
+200 OK
+
+The protected resource was successfully retrieved.
+
+============================================================
+FOOTHOLD ARTIFACT
+============================================================
+
+The retrieved foothold artifact has been preserved without modification.
+
+Location:
+
+raw-output/user.txt
+
+============================================================
+ASSESSMENT NOTES
+============================================================
+
+No exploitation techniques were used.
+
+No authentication bypasses were attempted.
+
+No brute force activity occurred.
+
+No out-of-scope assets were contacted.
+
+The foothold was obtained entirely through the intended discovery sequence provided by the assessment environment.
+
+============================================================
+END OF EVIDENCE
+============================================================Ubuntu Bridge Initiative
+Advanced Stage 5
+
+Intern ID: UBI-2026-0362
+Evidence Marker: UBI-A5-5039E61118C8
+
+============================================================
+FOOTHOLD EVIDENCE
+============================================================
+
+Target
+
+Host:
+127.0.0.1
+
+Assessment Objective
+
+Obtain the authorized foothold artifact using only the discovery workflow permitted by the assessment environment.
+
+============================================================
+DISCOVERY CHAIN
+============================================================
+
+1. DNS Resolution
+
+Resolved target:
+
+127.0.0.1
+
+------------------------------------------------------------
+
+2. TCP Port Discovery
+
+Open TCP services discovered:
+
+19271/tcp
+22557/tcp
+
+The assessment scope validator prevented communication with any ports marked out of scope.
+
+------------------------------------------------------------
+
+3. Service Classification
+
+19271/tcp
+Protocol: HTTP
+
+22557/tcp
+Protocol: Text Service (Relay)
+
+------------------------------------------------------------
+
+4. Capability Discovery
+
+The relay service exposed the following capabilities:
+
+CAPS
+ROUTE
+QUIT
+
+Authentication:
+none
+
+------------------------------------------------------------
+
+5. Route Discovery
+
+The relay service returned:
+
+Virtual Host:
+dispatch-b14445a.meridian.local
+
+Route Proof:
+(Generated dynamically during assessment execution)
+
+The route proof was used as intended by the assessment workflow.
+
+------------------------------------------------------------
+
+6. HTTP Discovery
+
+The HTTP service responded successfully.
+
+Additional resources discovered included:
+
+robots.txt
+ops-diagnostics
+
+------------------------------------------------------------
+
+7. Diagnostics Retrieval
+
+The diagnostics endpoint provided temporary support credentials and identified the signal service responsible for route proof generation.
+
+Credentials obtained through the diagnostics endpoint were then used during the authorized HTTP workflow.
+
+------------------------------------------------------------
+
+8. Hidden Resource Discovery
+
+The following resources were identified:
+
+/ops-diagnostics
+/user.txt
+
+------------------------------------------------------------
+
+9. Authorized Retrieval
+
+Initial request:
+
+/user.txt
+
+HTTP Status:
+
+403 Forbidden
+
+After supplying the authorized credentials obtained through the assessment workflow:
+
+HTTP Status:
+
+200 OK
+
+The protected resource was successfully retrieved.
+
+============================================================
+FOOTHOLD ARTIFACT
+============================================================
+
+The retrieved foothold artifact has been preserved without modification.
+
+Location:
+
+raw-output/user.txt
+
+============================================================
+ASSESSMENT NOTES
+============================================================
+
+No exploitation techniques were used.
+
+No authentication bypasses were attempted.
+
+No brute force activity occurred.
+
+No out-of-scope assets were contacted.
+
+The foothold was obtained entirely through the intended discovery sequence provided by the assessment environment.
+
+============================================================
+END OF EVIDENCE
+============================================================
